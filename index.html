@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Royal Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- HEADER LUAR -->
+    <header class="top-header">
+        <h2>Royal Dashboard</h2>
+        <input type="text" class="search-bar" placeholder="Cari Kelas, Dokumen, Aktifitas dll...">
+    </header>
+
+    <div class="container">
+
+        <!-- SIDEBAR -->
+        <nav class="sidebar">
+            <ul>
+                <li id="homeBtn">Home</li>
+                <li id="mahasiswaBtn">Mahasiswa</li>
+                <li id="kelasBtn">Kelas</li>
+                <li id="aktifitasBtn" class="menu">Aktifitas</li>
+                <li id="statistikBtn">Statistik</li>
+                <li id="dokumenBtn">Dokumen</li>
+                <li>Settings</li>
+                <li class="signout">Sign Out</li>
+            </ul>
+        </nav>
+
+        <!-- KONTEN -->
+        <div class="content">
+
+            <div class="banner">
+    <div class="banner-text">
+        <h2 id="welcomeTitle">Selamat Datang, Nama Mahasiswa Kelas SI-3X</h2>
+        <p>Kamu memiliki Statistik, 3 Progres Kelas, 4 Aktifitas Selanjutnya dan 3 Lampiran Dokumen yang ada pada aplikasi ini.</p>
+    </div>
+    <img src="anisafd.jpeg" class="profile-img">
+</div>
+            <div class="cards">
+
+                <!-- Statistik -->
+                <div class="card" id="statistikCard">
+                    <h3>Statistik Mahasiswa</h3>
+                    <img src="statistik.jpeg" class="img-box">
+                </div>
+
+                <!-- Progress Kelas -->
+                <div class="card" id="progresCard">
+    <h3>Progress Kelas</h3>
+
+    <div class="mini-card">
+        <span class="mini-title">Matakuliah A</span>
+        <span class="mini-sub">78 Pendaftar</span>
+    </div>
+
+    <div class="mini-card">
+        <span class="mini-title">Matakuliah B</span>
+        <span class="mini-sub">30 Pendaftar</span>
+    </div>
+
+    <div class="mini-card">
+        <span class="mini-title">Matakuliah C</span>
+        <span class="mini-sub">40 Pendaftar</span>
+    </div>
+
+    <div class="mini-card">
+        <span class="mini-title">Matakuliah D</span>
+        <span class="mini-sub">10 Pendaftar</span>
+    </div>
+</div>
+
+                <!-- Aktivitas -->
+                <div class="card" id="aktifitasCard">
+    <h3>Aktifitas Selanjutnya</h3>
+
+    <div class="mini-card">
+        <span class="mini-title">Perkuliahan Daring</span>
+        <span class="mini-sub">Senin, 15 Januari 2025</span>
+    </div>
+
+    <div class="mini-card">
+        <span class="mini-title">Perkuliahan Daring</span>
+        <span class="mini-sub">Selasa, 15 Februari 2025</span>
+    </div>
+
+    <div class="mini-card">
+        <span class="mini-title">Perkuliahan Daring</span>
+        <span class="mini-sub">Rabu, 15 Maret 2025</span>
+    </div>
+
+    <div class="mini-card">
+        <span class="mini-title">Perkuliahan Daring</span>
+        <span class="mini-sub">Kamis, 15 April 2025</span>
+    </div>
+</div>
+                
+<!-- LAMPIRAN -->
+    <div class="lampiran-container" id="lampiranSection">
+    <h3 class="lampiran-title">Lampiran</h3>
+
+    <div class="lampiran-item">
+        <span class="lamp-item-title">Lampiran Dokumen 1</span>
+        <span class="lamp-item-desc">- Matakuliah A | Tugas Bersama</span>
+        <a href="#" class="lamp-item-link">Lihat dokumen</a>
+    </div>
+
+    <div class="lampiran-item">
+        <span class="lamp-item-title">Lampiran Dokumen 2</span>
+        <span class="lamp-item-desc">- Matakuliah B | Presentasi</span>
+        <a href="#" class="lamp-item-link">Lihat dokumen</a>
+    </div>
+
+    <div class="lampiran-item">
+        <span class="lamp-item-title">Lampiran Dokumen 3</span>
+        <span class="lamp-item-desc">- Matakuliah C | Scan Modul</span>
+        <a href="#" class="lamp-item-link">Lihat dokumen</a>
+    </div>
+</div>
+    </div>
+
+</div>
+    </div>
+</div>
+
+
+            </div>
+
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
